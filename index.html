@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMK NEGERI 1 BANJAR</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+header {
+    position: sticky;
+    top: 0;
+    background: #0b3d2e;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.btn-nav {
+    background: #1abc9c;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.btn {
+    margin-top: 20px;
+    background: #1abc9c;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* SECTION */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* JURUSAN */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #145a41;
+    color: white;
+    margin: 10px;
+    padding: 20px;
+    width: 180px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* KEUNGGULAN */
+.unggulan {
+    background: #e8f5e9;
+}
+
+.card2 {
+    background: white;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, select {
+    margin: 10px 0;
+    padding: 10px;
+}
+
+button {
+    background: #0b3d2e;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: #0b3d2e;
+    color: white;
+    padding: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .hero {
+        height: auto;
+        padding: 60px 20px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <h1>SMK NEGERI 1 BANJAR</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#jurusan">Jurusan</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#daftar" class="btn-nav">Daftar</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <h2>Sekolah Unggulan & Siap Kerja</h2>
+    <p>Membentuk generasi kreatif, terampil, dan profesional</p>
+    <a href="#daftar" class="btn">Daftar Sekarang</a>
+</section>
+
+<!-- JURUSAN -->
+<section id="jurusan">
+    <h2>Jurusan Kami</h2>
+    <div class="container">
+
+        <div class="card">
+            <h3>RPL</h3>
+            <p>Rekayasa Perangkat Lunak</p>
+        </div>
+
+        <div class="card">
+            <h3>AKL</h3>
+            <p>Akuntansi dan Keuangan Lembaga</p>
+        </div>
+
+        <div class="card">
+            <h3>BCF</h3>
+            <p>Broadcasting & Perfilman</p>
+        </div>
+
+        <div class="card">
+            <h3>DKV</h3>
+            <p>Desain Komunikasi Visual</p>
+        </div>
+
+        <div class="card">
+            <h3>PM</h3>
+            <p>Pemasaran</p>
+        </div>
+
+        <div class="card">
+            <h3>MPLB</h3>
+            <p>Manajemen Perkantoran & Layanan Bisnis</p>
+        </div>
+
+        <div class="card">
+            <h3>TBS</h3>
+            <p>Tata Busana</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section class="unggulan">
+    <h2>Kenapa Pilih Kami?</h2>
+    <div class="container">
+        <div class="card2">✔ Guru Profesional</div>
+        <div class="card2">✔ Fasilitas Lengkap</div>
+        <div class="card2">✔ Praktek Langsung</div>
+        <div class="card2">✔ Siap Kerja</div>
+    </div>
+</section>
+
+<!-- TENTANG -->
+<section id="tentang">
+    <h2>Tentang Sekolah</h2>
+    <p>
+        SMK NEGERI 1 BANJAR adalah sekolah kejuruan yang fokus pada pengembangan skill siswa
+        sesuai kebutuhan industri.
+    </p>
+</section>
+
+<!-- PENDAFTARAN -->
+<section id="daftar">
+    <h2>Pendaftaran Siswa Baru</h2>
+    <form>
+        <input type="text" placeholder="Nama Lengkap" required>
+        <input type="text" placeholder="Asal Sekolah" required>
+        <select required>
+            <option>Pilih Jurusan</option>
+            <option>RPL</option>
+            <option>AKL</option>
+            <option>BCF</option>
+            <option>DKV</option>
+            <option>PM</option>
+            <option>MPLB</option>
+            <option>TBS</option>
+        </select>
+        <button type="submit">Daftar</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>📍 Alamat: Indonesia</p>
+    <p>📞 Kontak: 0877-6409-6990</p>
+    <p>© 2026 SMK NEGERI 1 BANJAR</p>
+</footer>
+
+</body>
+</html>
